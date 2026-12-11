@@ -1,0 +1,31 @@
+QWidget { background: #171d26; color: #e4eaf1; font-size: 13px; }
+QLabel { background: transparent; }
+QLabel#brand { color: #77e1ce; font-size: 27px; font-weight: 700; }
+QLabel#muted { color: #a4b1c2; }
+QLabel#section { color: #a4b1c2; font-size: 11px; font-weight: 700; padding: 4px 0; }
+QLabel#previewHeading { font-size: 18px; font-weight: 600; }
+QPushButton, QComboBox { background: #273342; border: 1px solid #3b4c60; border-radius: 6px; padding: 8px 12px; }
+QPushButton:hover, QComboBox:hover { background: #34465b; }
+QPushButton:pressed { background: #20303e; }
+QPushButton:disabled { color: #7a8797; background: #202833; }
+QPushButton#primary { background: #77e1ce; color: #132d29; border: 1px solid #77e1ce; font-weight: 700; }
+QPushButton#primary:hover { background: #a1efdf; }
+QPushButton#primary:disabled { background: #2e514c; color: #a4b1c2; border-color: #2e514c; }
+QLineEdit { background: #202936; border: 1px solid #3b4c60; border-radius: 7px; padding: 10px 12px; font-size: 16px; selection-background-color: #376e74; }
+QLineEdit:focus, QPlainTextEdit:focus, QTableView:focus, QListWidget:focus { border-color: #77e1ce; }
+QTableView, QPlainTextEdit, QListWidget { background: #202936; alternate-background-color: #232e3c; border: 1px solid #354456; border-radius: 6px; selection-background-color: #34545d; selection-color: #f2fffc; }
+QTableView::item { padding: 5px; border: none; }
+QHeaderView::section { background: #293646; border: none; border-bottom: 1px solid #405167; padding: 8px; color: #c4d0df; font-weight: 600; }
+QPlainTextEdit { padding: 10px; selection-background-color: #376e74; }
+QComboBox QAbstractItemView { background: #273342; selection-background-color: #34545d; }
+QSplitter::handle { background: #354456; width: 3px; }
+QProgressBar { border: 1px solid #3b4c60; border-radius: 4px; background: #202936; min-height: 8px; max-height: 8px; }
+QProgressBar::chunk { background: #77e1ce; border-radius: 3px; }
+QToolTip { color: #e4eaf1; background: #273342; border: 1px solid #3b4c60; }
+QCheckBox { spacing: 6px; }
+QScrollBar:vertical { background: #202936; width: 12px; margin: 0; }
+QScrollBar::handle:vertical { background: #46576b; min-height: 24px; border-radius: 4px; }
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0; }
+QScrollBar:horizontal { background: #202936; height: 12px; margin: 0; }
+QScrollBar::handle:horizontal { background: #46576b; min-width: 24px; border-radius: 4px; }
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0; }
